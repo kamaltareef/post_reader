@@ -21,6 +21,10 @@ Optional: `--dart-define=AI_MODEL=<model name>` (default `gemini-3.8-flash`).
 - `lib/main.dart`: post list screen with `FutureBuilder`, pull-to-refresh, Retry, send button
 - `lib/ai_service.dart`, `lib/ask_ai_screen.dart`: Ask AI challenge
 
+## Answers
+
+See [ANSWERS.md](ANSWERS.md) for the use of AI and the "check your understanding" questions.
+
 ## Screenshots
 
 | Loading | Post list | Created post | AI answer | Error |
